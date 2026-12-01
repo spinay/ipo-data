@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-30T06:45:37.978Z",
+  "version": "2026-12-01T01:10:55.532Z",
   "count": 46,
   "ipos": [
     {
@@ -345,7 +345,7 @@
       "price_band_low": 70400,
       "price_band_high": 90500,
       "confirmed_price": 90500,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "미래에셋증권",
@@ -416,7 +416,7 @@
       "price_band_low": 15000,
       "price_band_high": 18000,
       "confirmed_price": 18000,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "삼성증권"
@@ -439,7 +439,7 @@
       "price_band_low": 12600,
       "price_band_high": 15300,
       "confirmed_price": 15300,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "신한투자증권"
@@ -462,7 +462,7 @@
       "price_band_low": 7600,
       "price_band_high": 9000,
       "confirmed_price": 9000,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "미래에셋증권"
@@ -508,7 +508,7 @@
       "price_band_low": 14000,
       "price_band_high": 17000,
       "confirmed_price": 17000,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "한국투자증권"
@@ -531,7 +531,7 @@
       "price_band_low": 10600,
       "price_band_high": 12400,
       "confirmed_price": 12400,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "대신증권"
@@ -554,7 +554,7 @@
       "price_band_low": 23000,
       "price_band_high": 26500,
       "confirmed_price": 26500,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "삼성증권"
@@ -577,7 +577,7 @@
       "price_band_low": 16400,
       "price_band_high": 20200,
       "confirmed_price": 20200,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "미래에셋증권"
@@ -623,7 +623,7 @@
       "price_band_low": 9400,
       "price_band_high": 11000,
       "confirmed_price": 11000,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "대신증권"
@@ -646,7 +646,7 @@
       "price_band_low": 10000,
       "price_band_high": 12000,
       "confirmed_price": 12000,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "한국투자증권"
@@ -715,7 +715,7 @@
       "price_band_low": 9600,
       "price_band_high": 11700,
       "confirmed_price": 11700,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "하나증권"
@@ -762,13 +762,13 @@
       "price_band_low": 13000,
       "price_band_high": 16500,
       "confirmed_price": 16500,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 50,
       "deposit_ratio": 0.5,
       "underwriters": [
         "신영증권"
       ],
-      "status": "forecasting",
-      "competition_rate": null,
+      "status": "subscribing",
+      "competition_rate": 933.57,
       "dart_corp_code": "01795859"
     },
     {
@@ -785,7 +785,7 @@
       "price_band_low": 20000,
       "price_band_high": 24000,
       "confirmed_price": null,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "한국투자증권"
@@ -855,7 +855,7 @@
       "price_band_low": 10000,
       "price_band_high": 13000,
       "confirmed_price": null,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "한국투자증권",
@@ -879,7 +879,7 @@
       "price_band_low": 8000,
       "price_band_high": 11000,
       "confirmed_price": null,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "한국투자증권"
@@ -902,7 +902,7 @@
       "price_band_low": 9500,
       "price_band_high": 11500,
       "confirmed_price": null,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "미래에셋증권"
@@ -925,7 +925,7 @@
       "price_band_low": 9700,
       "price_band_high": 12200,
       "confirmed_price": 12200,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "삼성증권"
@@ -948,7 +948,7 @@
       "price_band_low": 17500,
       "price_band_high": 20200,
       "confirmed_price": null,
-      "min_subscription_qty": 10,
+      "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "신한투자증권",
