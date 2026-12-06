@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-06T06:10:13.458Z",
+  "version": "2026-12-06T07:24:25.152Z",
   "count": 45,
   "ipos": [
     {
@@ -26,7 +26,9 @@
       ],
       "status": "listed",
       "competition_rate": 55.23,
-      "dart_corp_code": "01279698"
+      "dart_corp_code": "01279698",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-04-27_코스모로보틱스",
@@ -51,7 +53,9 @@
       ],
       "status": "listed",
       "competition_rate": 1140.11,
-      "dart_corp_code": "01802928"
+      "dart_corp_code": "01802928",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-05-05_폴레드",
@@ -74,7 +78,9 @@
       ],
       "status": "listed",
       "competition_rate": 1486.66,
-      "dart_corp_code": "01565364"
+      "dart_corp_code": "01565364",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-05-11_마키나락스",
@@ -98,7 +104,9 @@
       ],
       "status": "listed",
       "competition_rate": 1196.08,
-      "dart_corp_code": "01709065"
+      "dart_corp_code": "01709065",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-05-11_스트라드비젼",
@@ -121,7 +129,9 @@
       ],
       "status": "listed",
       "competition_rate": null,
-      "dart_corp_code": "01370517"
+      "dart_corp_code": "01370517",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-05-20_피스피스스튜디오",
@@ -145,7 +155,9 @@
       ],
       "status": "listed",
       "competition_rate": 847.76,
-      "dart_corp_code": "01755259"
+      "dart_corp_code": "01755259",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-06-01_매드업",
@@ -168,7 +180,9 @@
       ],
       "status": "listed",
       "competition_rate": 1396.29,
-      "dart_corp_code": "01379129"
+      "dart_corp_code": "01379129",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-08-26_스카이랩스",
@@ -191,7 +205,9 @@
       ],
       "status": "listed",
       "competition_rate": 63.41,
-      "dart_corp_code": "01586923"
+      "dart_corp_code": "01586923",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-09-10_네오사피엔스",
@@ -214,7 +230,9 @@
       ],
       "status": "listed",
       "competition_rate": 219.56,
-      "dart_corp_code": "01876251"
+      "dart_corp_code": "01876251",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-09-14_와이즈플래닛컴퍼니",
@@ -237,7 +255,9 @@
       ],
       "status": "listed",
       "competition_rate": 1248.47,
-      "dart_corp_code": "01867688"
+      "dart_corp_code": "01867688",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-09-16_글로벌테크놀로지",
@@ -260,7 +280,9 @@
       ],
       "status": "listed",
       "competition_rate": 123.19,
-      "dart_corp_code": "01564514"
+      "dart_corp_code": "01564514",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-09-16_덕산넵코어스",
@@ -283,7 +305,9 @@
       ],
       "status": "listed",
       "competition_rate": 868.64,
-      "dart_corp_code": "00960623"
+      "dart_corp_code": "00960623",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-09-17_브릴스",
@@ -306,7 +330,9 @@
       ],
       "status": "listed",
       "competition_rate": 1187.74,
-      "dart_corp_code": "01801026"
+      "dart_corp_code": "01801026",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-10-01_멜콘",
@@ -329,7 +355,9 @@
       ],
       "status": "listed",
       "competition_rate": 1136.84,
-      "dart_corp_code": "01028933"
+      "dart_corp_code": "01028933",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-10-07_엘리스그룹",
@@ -353,7 +381,9 @@
       ],
       "status": "listed",
       "competition_rate": 388.84,
-      "dart_corp_code": "01754737"
+      "dart_corp_code": "01754737",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-10-12_엠에스바이오",
@@ -376,7 +406,9 @@
       ],
       "status": "listed",
       "competition_rate": 1096.56,
-      "dart_corp_code": "01749559"
+      "dart_corp_code": "01749559",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-10-13_디티에스",
@@ -400,7 +432,9 @@
       ],
       "status": "listed",
       "competition_rate": 983.98,
-      "dart_corp_code": "00534729"
+      "dart_corp_code": "00534729",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-10-20_크리에이츠",
@@ -423,7 +457,9 @@
       ],
       "status": "listed",
       "competition_rate": 240.46,
-      "dart_corp_code": "01540903"
+      "dart_corp_code": "01540903",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-10-20_티앤이코리아",
@@ -446,7 +482,9 @@
       ],
       "status": "listed",
       "competition_rate": 1041.02,
-      "dart_corp_code": "01543043"
+      "dart_corp_code": "01543043",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-10-21_인텔리빅스",
@@ -469,7 +507,9 @@
       ],
       "status": "listed",
       "competition_rate": 1234.3,
-      "dart_corp_code": "01649408"
+      "dart_corp_code": "01649408",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-10-22_래블업",
@@ -492,7 +532,9 @@
       ],
       "status": "listed",
       "competition_rate": 284.53,
-      "dart_corp_code": "01956751"
+      "dart_corp_code": "01956751",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-10-22_영광",
@@ -515,7 +557,9 @@
       ],
       "status": "listed",
       "competition_rate": 1000.07,
-      "dart_corp_code": "00579342"
+      "dart_corp_code": "00579342",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-10-22_이에스티",
@@ -538,7 +582,9 @@
       ],
       "status": "listed",
       "competition_rate": 630.1,
-      "dart_corp_code": "01378005"
+      "dart_corp_code": "01378005",
+      "open_price": null,
+      "grade": null
     },
     {
       "canonical_key": "2026-11-02_동원파츠",
@@ -561,7 +607,9 @@
       ],
       "status": "listed",
       "competition_rate": 840.86,
-      "dart_corp_code": "00784184"
+      "dart_corp_code": "00784184",
+      "open_price": 51100,
+      "grade": null
     },
     {
       "canonical_key": "2026-11-02_바로팜",
@@ -584,7 +632,9 @@
       ],
       "status": "listed",
       "competition_rate": 152.36,
-      "dart_corp_code": "01835829"
+      "dart_corp_code": "01835829",
+      "open_price": 16000,
+      "grade": null
     },
     {
       "canonical_key": "2026-11-03_넥스아이",
@@ -607,7 +657,9 @@
       ],
       "status": "listed",
       "competition_rate": 66.58,
-      "dart_corp_code": "01863318"
+      "dart_corp_code": "01863318",
+      "open_price": 7620,
+      "grade": null
     },
     {
       "canonical_key": "2026-11-04_영광와이케이엠씨",
@@ -630,7 +682,9 @@
       ],
       "status": "listed",
       "competition_rate": 1163.35,
-      "dart_corp_code": "00960234"
+      "dart_corp_code": "00960234",
+      "open_price": 16170,
+      "grade": null
     },
     {
       "canonical_key": "2026-11-05_옵토닉스",
@@ -653,7 +707,9 @@
       ],
       "status": "listed",
       "competition_rate": 1201.81,
-      "dart_corp_code": "01658035"
+      "dart_corp_code": "01658035",
+      "open_price": 31000,
+      "grade": null
     },
     {
       "canonical_key": "2026-11-06_에이엘로봇",
@@ -676,7 +732,9 @@
       ],
       "status": "listed",
       "competition_rate": 871.74,
-      "dart_corp_code": "01797635"
+      "dart_corp_code": "01797635",
+      "open_price": 15100,
+      "grade": null
     },
     {
       "canonical_key": "2026-11-10_하나에어로다이내믹스",
@@ -699,7 +757,9 @@
       ],
       "status": "listed",
       "competition_rate": 1051.38,
-      "dart_corp_code": "01025617"
+      "dart_corp_code": "01025617",
+      "open_price": 10130,
+      "grade": null
     },
     {
       "canonical_key": "2026-11-12_엠비디",
@@ -722,7 +782,9 @@
       ],
       "status": "listed",
       "competition_rate": 187.1,
-      "dart_corp_code": "01705740"
+      "dart_corp_code": "01705740",
+      "open_price": 5930,
+      "grade": null
     },
     {
       "canonical_key": "2026-11-18_유캐스트",
@@ -746,7 +808,9 @@
       ],
       "status": "listed",
       "competition_rate": 173.42,
-      "dart_corp_code": "01705573"
+      "dart_corp_code": "01705573",
+      "open_price": 14050,
+      "grade": null
     },
     {
       "canonical_key": "2026-12-01_엔키화이트햇",
@@ -769,6 +833,8 @@
       ],
       "status": "waitingListing",
       "competition_rate": 933.57,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "01795859"
     },
     {
@@ -793,6 +859,8 @@
       ],
       "status": "upcoming",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "01136597"
     },
     {
@@ -816,6 +884,8 @@
       ],
       "status": "forecasting",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "01706509"
     },
     {
@@ -840,6 +910,8 @@
       ],
       "status": "upcoming",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "01860700"
     },
     {
@@ -863,6 +935,8 @@
       ],
       "status": "upcoming",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "01135039"
     },
     {
@@ -886,6 +960,8 @@
       ],
       "status": "upcoming",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "00566418"
     },
     {
@@ -909,6 +985,8 @@
       ],
       "status": "forecasting",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "01950720"
     },
     {
@@ -932,6 +1010,8 @@
       ],
       "status": "upcoming",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "00208709"
     },
     {
@@ -955,6 +1035,8 @@
       ],
       "status": "upcoming",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "01044092"
     },
     {
@@ -980,6 +1062,8 @@
       ],
       "status": "upcoming",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "01182790"
     },
     {
@@ -1004,6 +1088,8 @@
       ],
       "status": "upcoming",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "01013612"
     },
     {
@@ -1028,6 +1114,8 @@
       ],
       "status": "upcoming",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "01912128"
     },
     {
@@ -1051,6 +1139,8 @@
       ],
       "status": "upcoming",
       "competition_rate": null,
+      "open_price": null,
+      "grade": null,
       "dart_corp_code": "01077540"
     }
   ]
