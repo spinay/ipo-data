@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08T10:15:50.141Z",
+  "version": "2026-12-09T10:01:50.948Z",
   "count": 44,
   "ipos": [
     {
@@ -856,7 +856,7 @@
       "underwriters": [
         "대신증권"
       ],
-      "status": "forecasting",
+      "status": "subscribing",
       "competition_rate": 74.28,
       "open_price": null,
       "grade": null,
@@ -882,7 +882,7 @@
         "한국투자증권",
         "BNK투자증권"
       ],
-      "status": "upcoming",
+      "status": "subscribing",
       "competition_rate": 83.81,
       "open_price": null,
       "grade": null,
