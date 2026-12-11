@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10T13:33:11.501Z",
+  "version": "2026-12-11T02:17:39.355Z",
   "count": 43,
   "ipos": [
     {
@@ -831,9 +831,9 @@
       "underwriters": [
         "신영증권"
       ],
-      "status": "waitingListing",
+      "status": "listed",
       "competition_rate": 933.57,
-      "open_price": null,
+      "open_price": 40150,
       "grade": null,
       "dart_corp_code": "01795859"
     },
@@ -856,7 +856,7 @@
       "underwriters": [
         "대신증권"
       ],
-      "status": "subscribing",
+      "status": "closed",
       "competition_rate": 74.28,
       "open_price": null,
       "grade": null,
@@ -882,7 +882,7 @@
         "한국투자증권",
         "BNK투자증권"
       ],
-      "status": "subscribing",
+      "status": "closed",
       "competition_rate": 83.81,
       "open_price": null,
       "grade": null,
@@ -907,7 +907,7 @@
       "underwriters": [
         "한국투자증권"
       ],
-      "status": "upcoming",
+      "status": "subscribing",
       "competition_rate": 217.02,
       "open_price": null,
       "grade": null,
@@ -943,7 +943,7 @@
       "company_name": "제논",
       "sector": "IPO",
       "business_summary": "",
-      "demand_start": "2026-10-25",
+      "demand_start": null,
       "demand_end": null,
       "subscription_start": "2026-12-14",
       "subscription_end": "2026-12-15",
@@ -957,7 +957,7 @@
       "underwriters": [
         "삼성증권"
       ],
-      "status": "forecasting",
+      "status": "upcoming",
       "competition_rate": null,
       "open_price": null,
       "grade": null,
