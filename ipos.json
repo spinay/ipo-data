@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-11T07:19:13.015Z",
+  "version": "2026-12-11T13:57:34.669Z",
   "count": 43,
   "ipos": [
     {
@@ -962,17 +962,17 @@
       "listing_date": null,
       "price_band_low": 9500,
       "price_band_high": 11500,
-      "confirmed_price": null,
+      "confirmed_price": 11500,
       "min_subscription_qty": 20,
       "deposit_ratio": 0.5,
       "underwriters": [
         "미래에셋증권"
       ],
       "status": "upcoming",
-      "competition_rate": null,
-      "lockup_pct": null,
+      "competition_rate": 879.92,
+      "lockup_pct": 1.07,
       "open_price": null,
-      "grade": null,
+      "grade": "B",
       "dart_corp_code": "00566418"
     },
     {
