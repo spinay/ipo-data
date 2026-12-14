@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13T11:59:17.369Z",
+  "version": "2026-12-14T12:48:52.469Z",
   "count": 43,
   "ipos": [
     {
@@ -880,7 +880,7 @@
       "subscription_start": "2026-12-09",
       "subscription_end": "2026-12-10",
       "refund_date": "2026-12-14",
-      "listing_date": null,
+      "listing_date": "2026-12-18",
       "price_band_low": 12300,
       "price_band_high": 16600,
       "confirmed_price": 10000,
@@ -889,7 +889,7 @@
       "underwriters": [
         "대신증권"
       ],
-      "status": "closed",
+      "status": "waitingListing",
       "competition_rate": 74.28,
       "open_price": null,
       "grade": "C",
@@ -906,7 +906,7 @@
       "subscription_start": "2026-12-09",
       "subscription_end": "2026-12-10",
       "refund_date": "2026-12-14",
-      "listing_date": null,
+      "listing_date": "2026-12-21",
       "price_band_low": 10000,
       "price_band_high": 13000,
       "confirmed_price": 8000,
@@ -916,7 +916,7 @@
         "한국투자증권",
         "BNK투자증권"
       ],
-      "status": "closed",
+      "status": "waitingListing",
       "competition_rate": 83.81,
       "lockup_pct": 0.08,
       "open_price": null,
@@ -968,7 +968,7 @@
       "underwriters": [
         "미래에셋증권"
       ],
-      "status": "upcoming",
+      "status": "subscribing",
       "competition_rate": 879.92,
       "lockup_pct": 1.07,
       "open_price": null,
@@ -994,7 +994,7 @@
       "underwriters": [
         "삼성증권"
       ],
-      "status": "upcoming",
+      "status": "subscribing",
       "competition_rate": 65.52,
       "lockup_pct": 0,
       "open_price": null,
