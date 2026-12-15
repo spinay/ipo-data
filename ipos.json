@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-14T12:48:52.469Z",
+  "version": "2026-12-15T18:50:24.434Z",
   "count": 43,
   "ipos": [
     {
@@ -942,7 +942,7 @@
       "underwriters": [
         "한국투자증권"
       ],
-      "status": "subscribing",
+      "status": "closed",
       "competition_rate": 217.02,
       "lockup_pct": 1.85,
       "open_price": null,
@@ -968,7 +968,7 @@
       "underwriters": [
         "미래에셋증권"
       ],
-      "status": "subscribing",
+      "status": "closed",
       "competition_rate": 879.92,
       "lockup_pct": 1.07,
       "open_price": null,
@@ -994,7 +994,7 @@
       "underwriters": [
         "삼성증권"
       ],
-      "status": "subscribing",
+      "status": "closed",
       "competition_rate": 65.52,
       "lockup_pct": 0,
       "open_price": null,
