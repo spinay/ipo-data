@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-16T11:23:20.236Z",
+  "version": "2026-12-17T04:54:16.667Z",
   "count": 43,
   "ipos": [
     {
@@ -959,7 +959,7 @@
       "subscription_start": "2026-12-14",
       "subscription_end": "2026-12-15",
       "refund_date": "2026-12-17",
-      "listing_date": null,
+      "listing_date": "2026-12-23",
       "price_band_low": 9500,
       "price_band_high": 11500,
       "confirmed_price": 11500,
@@ -968,7 +968,7 @@
       "underwriters": [
         "미래에셋증권"
       ],
-      "status": "closed",
+      "status": "waitingListing",
       "competition_rate": 879.92,
       "lockup_pct": 1.07,
       "open_price": null,
