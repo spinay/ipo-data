@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-17T04:54:16.667Z",
+  "version": "2026-12-18T04:14:41.144Z",
   "count": 43,
   "ipos": [
     {
@@ -889,9 +889,9 @@
       "underwriters": [
         "대신증권"
       ],
-      "status": "waitingListing",
+      "status": "listed",
       "competition_rate": 74.28,
-      "open_price": null,
+      "open_price": 15130,
       "grade": "C",
       "dart_corp_code": "01706509",
       "lockup_pct": 0.01
@@ -985,7 +985,7 @@
       "subscription_start": "2026-12-14",
       "subscription_end": "2026-12-15",
       "refund_date": "2026-12-17",
-      "listing_date": null,
+      "listing_date": "2026-12-24",
       "price_band_low": 9700,
       "price_band_high": 12200,
       "confirmed_price": 8000,
@@ -994,7 +994,7 @@
       "underwriters": [
         "삼성증권"
       ],
-      "status": "closed",
+      "status": "waitingListing",
       "competition_rate": 65.52,
       "lockup_pct": 0,
       "open_price": null,
