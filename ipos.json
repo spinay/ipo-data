@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20T03:55:06.945Z",
+  "version": "2026-12-21T04:30:32.813Z",
   "count": 43,
   "ipos": [
     {
@@ -916,10 +916,10 @@
         "한국투자증권",
         "BNK투자증권"
       ],
-      "status": "waitingListing",
+      "status": "listed",
       "competition_rate": 83.81,
       "lockup_pct": 0.08,
-      "open_price": null,
+      "open_price": 17700,
       "grade": "C",
       "dart_corp_code": "01860700"
     },
