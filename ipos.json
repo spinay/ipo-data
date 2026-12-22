@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-21T04:30:32.813Z",
-  "count": 43,
+  "version": "2026-12-22T05:57:25.097Z",
+  "count": 44,
   "ipos": [
     {
       "canonical_key": "2026-04-20_채비",
@@ -942,10 +942,10 @@
       "underwriters": [
         "한국투자증권"
       ],
-      "status": "waitingListing",
+      "status": "listed",
       "competition_rate": 217.02,
       "lockup_pct": 1.85,
-      "open_price": null,
+      "open_price": 17310,
       "grade": "C",
       "dart_corp_code": "01135039"
     },
@@ -1134,6 +1134,32 @@
       "open_price": null,
       "grade": null,
       "dart_corp_code": "01013612"
+    },
+    {
+      "canonical_key": "2027-02-02_바이다",
+      "company_name": "바이다",
+      "sector": "IPO",
+      "business_summary": "",
+      "demand_start": null,
+      "demand_end": null,
+      "subscription_start": "2027-02-02",
+      "subscription_end": "2027-02-03",
+      "refund_date": "2027-02-05",
+      "listing_date": null,
+      "price_band_low": 7000,
+      "price_band_high": 9000,
+      "confirmed_price": null,
+      "min_subscription_qty": 10,
+      "deposit_ratio": 0.5,
+      "underwriters": [
+        "NH투자증권"
+      ],
+      "status": "upcoming",
+      "competition_rate": null,
+      "lockup_pct": null,
+      "open_price": null,
+      "grade": null,
+      "dart_corp_code": "01625480"
     }
   ]
 }
