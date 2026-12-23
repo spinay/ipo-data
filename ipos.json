@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22T05:57:25.097Z",
+  "version": "2026-12-23T05:09:55.585Z",
   "count": 44,
   "ipos": [
     {
@@ -968,10 +968,10 @@
       "underwriters": [
         "미래에셋증권"
       ],
-      "status": "waitingListing",
+      "status": "listed",
       "competition_rate": 879.92,
       "lockup_pct": 1.07,
-      "open_price": null,
+      "open_price": 23500,
       "grade": "B",
       "dart_corp_code": "00566418"
     },
