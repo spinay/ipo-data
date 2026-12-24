@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-23T05:09:55.585Z",
-  "count": 44,
+  "version": "2026-12-24T05:18:19.368Z",
+  "count": 45,
   "ipos": [
     {
       "canonical_key": "2026-04-20_채비",
@@ -994,10 +994,10 @@
       "underwriters": [
         "삼성증권"
       ],
-      "status": "waitingListing",
+      "status": "listed",
       "competition_rate": 65.52,
       "lockup_pct": 0,
-      "open_price": null,
+      "open_price": 25300,
       "grade": "C",
       "dart_corp_code": "01950720"
     },
@@ -1053,6 +1053,32 @@
       "open_price": null,
       "grade": null,
       "dart_corp_code": "01044092"
+    },
+    {
+      "canonical_key": "2027-01-21_비앤비코리아",
+      "company_name": "비앤비코리아",
+      "sector": "IPO",
+      "business_summary": "",
+      "demand_start": null,
+      "demand_end": null,
+      "subscription_start": "2027-01-21",
+      "subscription_end": "2027-01-22",
+      "refund_date": "2027-01-26",
+      "listing_date": null,
+      "price_band_low": 60000,
+      "price_band_high": 70000,
+      "confirmed_price": null,
+      "min_subscription_qty": 20,
+      "deposit_ratio": 0.5,
+      "underwriters": [
+        "미래에셋증권"
+      ],
+      "status": "upcoming",
+      "competition_rate": null,
+      "lockup_pct": null,
+      "open_price": null,
+      "grade": null,
+      "dart_corp_code": "01076240"
     },
     {
       "canonical_key": "2027-01-21_씨아이에스케미칼",
